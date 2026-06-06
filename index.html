@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>关东7日 · 经典观光攻略 | 日本旅行</title>
+<style>
+/* ===== CSS Variables ===== */
+:root {
+  --color-bg: #fafaf7;
+  --color-surface: #ffffff;
+  --color-text: #2c2c2c;
+  --color-text-secondary: #5c5c5c;
+  --color-text-muted: #8c8c8c;
+  --color-border: #e8e4df;
+  --color-primary: #2D4A6E;
+  --color-primary-light: #e8edf3;
+  --color-accent: #C44B3C;
+  --color-accent-light: #fdf0ee;
+  --color-gold: #B8860B;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.10);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "SF Mono", "Menlo", monospace;
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  --color-bg: #1a1a1c;
+  --color-surface: #252527;
+  --color-text: #e8e4df;
+  --color-text-secondary: #b0aca6;
+  --color-text-muted: #7a7570;
+  --color-border: #3a3632;
+  --color-primary: #6b9fd4;
+  --color-primary-light: #1e2d3d;
+  --color-accent: #e07363;
+  --color-accent-light: #2d1a17;
+  --color-gold: #d4a844;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.20);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.25);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.35);
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 120px; }
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--transition), color var(--transition);
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ===== Header ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  padding: 12px 0 8px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background var(--transition), border var(--transition);
+}
+.header-inner { max-width: 480px; margin: 0 auto; padding: 0 16px; }
+.header-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.header-subtitle { font-size: 0.78rem; color: var(--color-text-muted); margin-top: 2px; }
+
+/* ===== Tab Nav ===== */
+.tab-nav {
+  display: flex;
+  gap: 4px;
+  margin-top: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 4px;
+}
+.tab-nav::-webkit-scrollbar { display: none; }
+.tab-btn {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: 0.80rem;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.tab-btn:hover { border-color: var(--color-primary); color: var(--color-primary); }
+.tab-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* ===== Section ===== */
+.section {
+  padding: 28px 0 40px;
+  border-bottom: 1px solid var(--color-border);
+  transition: border var(--transition);
+}
+.section:last-of-type { border-bottom: none; }
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.day-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.day-badge--d1 { background: #2D4A6E; }
+.day-badge--d2 { background: #3D6B4F; }
+.day-badge--d3 { background: #6B5B8A; }
+.day-badge--d4 { background: #4A7A8C; }
+.day-badge--d5 { background: #C44B3C; }
+.day-badge--d6 { background: #B8860B; }
+.day-badge--d7 { background: #5C6B7A; }
+
+.section-title { font-size: 1.15rem; font-weight: 700; }
+.section-subtitle { font-size: 0.82rem; color: var(--color-text-muted); }
+
+/* ===== Cards ===== */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 16px;
+  overflow: hidden;
+  transition: all var(--transition);
+  border: 1px solid var(--color-border);
+}
+.card:hover { box-shadow: var(--shadow-md); }
+
+.card-header {
+  padding: 16px 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: background var(--transition);
+}
+.card-header:active { background: var(--color-primary-light); }
+.card-header-icon { font-size: 1.3rem; margin-right: 10px; flex-shrink: 0; }
+.card-header-text { flex: 1; }
+.card-header-title { font-weight: 600; font-size: 0.95rem; }
+.card-header-sub { font-size: 0.78rem; color: var(--color-text-muted); margin-top: 2px; }
+.card-arrow {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  transition: transform var(--transition);
+  flex-shrink: 0;
+}
+.card.open .card-arrow { transform: rotate(90deg); }
+
+.card-body { display: none; padding: 0 18px 18px; }
+.card.open .card-body { display: block; }
+
+.card-body p { font-size: 0.88rem; margin-bottom: 8px; color: var(--color-text-secondary); }
+.card-body p:last-child { margin-bottom: 0; }
+
+/* ===== Info Row ===== */
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 0;
+  font-size: 0.85rem;
+}
+.info-icon { flex-shrink: 0; width: 22px; text-align: center; font-size: 0.9rem; }
+.info-label { font-weight: 600; color: var(--color-text); white-space: nowrap; min-width: 60px; }
+.info-value { color: var(--color-text-secondary); }
+
+/* ===== Tags ===== */
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin: 2px 4px 2px 0;
+}
+.tag--time { background: #e8f0fe; color: #2D4A6E; }
+.tag--price { background: #fef3e4; color: #B8860B; }
+.tag--warn { background: var(--color-accent-light); color: var(--color-accent); }
+.tag--tip { background: #e8f5e9; color: #2e7d32; }
+[data-theme="dark"] .tag--time { background: #1e2d3d; }
+[data-theme="dark"] .tag--price { background: #2d2416; }
+[data-theme="dark"] .tag--tip { background: #1a2e1b; }
+
+/* ===== Highlight Box ===== */
+.highlight-box {
+  background: var(--color-accent-light);
+  border-left: 3px solid var(--color-accent);
+  padding: 12px 16px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 12px 0;
+  font-size: 0.85rem;
+}
+.highlight-box strong { color: var(--color-accent); }
+.highlight-box--info {
+  background: var(--color-primary-light);
+  border-left-color: var(--color-primary);
+}
+.highlight-box--info strong { color: var(--color-primary); }
+
+/* ===== Checklist ===== */
+.checklist {
+  list-style: none;
+  padding: 0;
+}
+.checklist li { margin-bottom: 6px; }
+.checklist label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition);
+  font-size: 0.88rem;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.checklist label:hover { border-color: var(--color-primary); }
+.checklist input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--color-border);
+  border-radius: 6px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all var(--transition);
+  position: relative;
+}
+.checklist input[type="checkbox"]:checked {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.checklist input[type="checkbox"]:checked::after {
+  content: '✓';
+  position: absolute;
+  top: -1px; left: 4px;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.checklist input[type="checkbox"]:checked + .check-text {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+.check-text { transition: color var(--transition); }
+
+/* ===== Route Flow ===== */
+.route-flow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.82rem;
+  padding: 12px 16px;
+  background: var(--color-primary-light);
+  border-radius: var(--radius-sm);
+  margin: 10px 0;
+  overflow-x: auto;
+}
+.route-flow .station {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--color-primary);
+  background: var(--color-surface);
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+}
+.route-flow .arrow { color: var(--color-text-muted); flex-shrink: 0; }
+
+/* ===== Transport Card ===== */
+.transport-card {
+  background: linear-gradient(135deg, #f8f6f2, #f0ede6);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px dashed var(--color-border);
+}
+[data-theme="dark"] .transport-card {
+  background: linear-gradient(135deg, #252523, #2a2824);
+}
+
+/* ===== FAB ===== */
+.fab {
+  position: fixed;
+  bottom: 24px;
+  right: max(16px, calc((100vw - 480px) / 2 + 16px));
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  z-index: 90;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+}
+.fab.visible { opacity: 1; transform: translateY(0); }
+.fab--theme {
+  bottom: 78px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  font-size: 1.1rem;
+}
+
+/* ===== Overview Timeline ===== */
+.timeline { position: relative; padding-left: 28px; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 10px; top: 4px; bottom: 4px;
+  width: 2px;
+  background: var(--color-border);
+  border-radius: 1px;
+}
+.timeline-item { position: relative; margin-bottom: 18px; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -18px; top: 6px;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid var(--color-bg);
+  z-index: 1;
+}
+.timeline-day { font-weight: 700; font-size: 0.9rem; }
+.timeline-desc { font-size: 0.82rem; color: var(--color-text-secondary); }
+
+/* ===== Budget Table ===== */
+.budget-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+.budget-table th, .budget-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+.budget-table th { font-weight: 600; color: var(--color-text-muted); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.budget-table tr:last-child td { border-bottom: none; font-weight: 700; }
+.budget-table .amount { text-align: right; font-family: var(--font-mono); }
+
+/* ===== Accordion Section ===== */
+.accordion { border-top: 1px solid var(--color-border); }
+.accordion-header {
+  padding: 14px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.92rem;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.accordion-body { display: none; padding-bottom: 16px; }
+.accordion.open .accordion-body { display: block; }
+.accordion.open .accordion-arrow { transform: rotate(180deg); }
+.accordion-arrow { transition: transform var(--transition); color: var(--color-text-muted); }
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+.footer a { color: var(--color-primary); text-decoration: none; }
+
+/* ===== Desktop adjustments ===== */
+@media (min-width: 768px) {
+  .container { max-width: 680px; }
+  .header-inner { max-width: 680px; }
+  .fab { right: max(24px, calc((100vw - 680px) / 2 + 24px)); }
+  .card-body { padding: 0 24px 24px; }
+  .card-header { padding: 20px 24px; }
+  .tab-btn { padding: 7px 18px; font-size: 0.84rem; }
+}
+
+/* ===== Transitions ===== */
+.fade-in { animation: fadeIn 0.4s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <div class="header-title">🗾 关东7日 · 经典观光</div>
+    <div class="header-subtitle">日光 → 富士山 → 镰仓 → 东京 · 2025</div>
+    <nav class="tab-nav" id="tabNav">
+      <button class="tab-btn active" data-target="overview">📋 概览</button>
+      <button class="tab-btn" data-target="day1">D1 日光</button>
+      <button class="tab-btn" data-target="day2">D2 日光</button>
+      <button class="tab-btn" data-target="day3">D3 富士山</button>
+      <button class="tab-btn" data-target="day4">D4 镰仓</button>
+      <button class="tab-btn" data-target="day5">D5 潮流</button>
+      <button class="tab-btn" data-target="day6">D6 传统</button>
+      <button class="tab-btn" data-target="day7">D7 返程</button>
+      <button class="tab-btn" data-target="info">ℹ️ 实用</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ===== 概览 Overview ===== -->
+<section class="section fade-in" id="overview">
+  <div class="section-header">
+    <span class="day-badge">📋</span>
+    <div>
+      <div class="section-title">行程速览</div>
+      <div class="section-subtitle">7天6晚 · 关东经典观光 · 先远后近</div>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-day">Day 1 · 抵达 &amp; 远郊</div>
+      <div class="timeline-desc">落地东京 → 东武日光线 → 日光 · 宿温泉旅馆 ♨️</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 2 · 日光一日游</div>
+      <div class="timeline-desc">东照宫 → 华严瀑布 → 战场之原 → 回东京 🏯</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 3 · 富士山近郊</div>
+      <div class="timeline-desc">河口湖风光 → 天上山缆车 → 温泉 → 傍晚回东京 🗻</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 4 · 镰仓一日游</div>
+      <div class="timeline-desc">江之电 → 高德院大佛 → 鹤冈八幡宫 → 小町通 🌊</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 5 · 东京潮流 &amp; 建筑</div>
+      <div class="timeline-desc">明治神宫 → 新国立竞技场 → 原宿/表参道 → 涩谷 🏙️</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 6 · 东京传统 &amp; 秘境</div>
+      <div class="timeline-desc">浅草寺 → 晴空塔 → 上野公园 → 根津神社 ⛩️</div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-day">Day 7 · 美食购物 &amp; 返程</div>
+      <div class="timeline-desc">丰洲市场 → 银座 → 前往机场 ✈️</div>
+    </div>
+  </div>
+
+  <!-- 预算估算 -->
+  <div class="card" style="margin-top: 24px;">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">💰</span>
+      <span class="card-header-text">
+        <div class="card-header-title">预算估算（每人）</div>
+        <div class="card-header-sub">不含国际机票 · 单位：日元 JPY</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <table class="budget-table">
+        <thead><tr><th>项目</th><th>明细</th><th class="amount">费用 (¥)</th></tr></thead>
+        <tbody>
+          <tr><td>🏨 住宿</td><td>6晚（1晚温泉旅馆 + 5晚东京酒店）</td><td class="amount">~85,000</td></tr>
+          <tr><td>🚆 交通</td><td>SPACIA X + 新干线 + 江之电 + 都内</td><td class="amount">~38,000</td></tr>
+          <tr><td>🍜 餐饮</td><td>7天每日 ~5,000</td><td class="amount">~35,000</td></tr>
+          <tr><td>🎫 门票</td><td>东照宫 + 晴空塔 + 缆车 + 其他</td><td class="amount">~12,000</td></tr>
+          <tr><td>📶 杂费</td><td>eSIM + 保险 + 零花</td><td class="amount">~15,000</td></tr>
+          <tr style="border-top: 2px solid var(--color-border);"><td colspan="2"><strong>合计</strong></td><td class="amount"><strong>~185,000</strong></td></tr>
+          <tr><td colspan="2" style="font-size:0.78rem; color: var(--color-text-muted);">约合人民币 ~8,800（按 0.047 汇率）</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 行前准备清单 -->
+  <div class="card" style="margin-top: 16px;">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">✅</span>
+      <span class="card-header-text">
+        <div class="card-header-title">行前准备清单</div>
+        <div class="card-header-sub">边收拾边打勾 · 刷新不丢失</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <ul class="checklist" id="checklist">
+        <li><label><input type="checkbox" data-check="passport"><span class="check-text">护照（有效期 &gt; 6个月）</span></label></li>
+        <li><label><input type="checkbox" data-check="visa"><span class="check-text">日本签证（确认贴在护照上）</span></label></li>
+        <li><label><input type="checkbox" data-check="flight"><span class="check-text">机票行程单（打印纸质备份）</span></label></li>
+        <li><label><input type="checkbox" data-check="hotel"><span class="check-text">酒店预订确认（日光温泉旅馆 + 东京酒店）</span></label></li>
+        <li><label><input type="checkbox" data-check="insurance"><span class="check-text">旅行保险</span></label></li>
+        <li><label><input type="checkbox" data-check="esim"><span class="check-text">购买日本 eSIM / 租随身 WiFi</span></label></li>
+        <li><label><input type="checkbox" data-check="suica"><span class="check-text">iPhone 钱包添加 Suica（或买 Welcome Suica）</span></label></li>
+        <li><label><input type="checkbox" data-check="cash"><span class="check-text">兑换日元现金（建议 ¥50,000-80,000）</span></label></li>
+        <li><label><input type="checkbox" data-check="spacia"><span class="check-text">预约 SPACIA X 特急（东武日光线）</span></label></li>
+        <li><label><input type="checkbox" data-check="skytree"><span class="check-text">预约晴空塔门票（提前选时段）</span></label></li>
+        <li><label><input type="checkbox" data-check="shibuya"><span class="check-text">预约涩谷 Sky 门票</span></label></li>
+        <li><label><input type="checkbox" data-check="clothes"><span class="check-text">衣物（6月：短袖+薄外套+舒适步行鞋）</span></label></li>
+        <li><label><input type="checkbox" data-check="umbrella"><span class="check-text">折叠伞（6月梅雨季）</span></label></li>
+        <li><label><input type="checkbox" data-check="charger"><span class="check-text">充电器 + 充电宝（注意电压 100V）</span></label></li>
+        <li><label><input type="checkbox" data-check="medicine"><span class="check-text">常备药（感冒药/肠胃药/创可贴）</span></label></li>
+        <li><label><input type="checkbox" data-check="app"><span class="check-text">下载 App：Google Maps / Japan Travel / 翻译软件</span></label></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Day 1 ===== -->
+<section class="section fade-in" id="day1">
+  <div class="section-header">
+    <span class="day-badge day-badge--d1">D1</span>
+    <div>
+      <div class="section-title">抵达 &amp; 直奔日光</div>
+      <div class="section-subtitle">机场 → 浅草 → 东武日光线 → 东武日光 · 宿温泉旅馆</div>
+    </div>
+  </div>
+
+  <!-- 交通方案 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🚆</span>
+      <span class="card-header-text">
+        <div class="card-header-title">交通方案 A：成田机场出发（推荐）</div>
+        <div class="card-header-sub">全程约 3.5 小时 · ~¥6,500</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="route-flow">
+        <span class="station">成田空港（成田空港 / Narita Airport）</span>
+        <span class="arrow">→</span>
+        <span class="station">京成Skyliner · 41分</span>
+        <span class="arrow">→</span>
+        <span class="station">京成上野駅（京成上野駅 / Keisei Ueno）</span>
+        <span class="arrow">→</span>
+        <span class="station">步行8分</span>
+        <span class="arrow">→</span>
+        <span class="station">東武浅草駅（東武浅草駅 / Tobu Asakusa）</span>
+        <span class="arrow">→</span>
+        <span class="station">SPACIA X 特急 · 1h50m</span>
+        <span class="arrow">→</span>
+        <span class="station">東武日光駅（東武日光駅 / Tobu Nikko）</span>
+      </div>
+
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">Skyliner</span><span class="info-value">成田空港 → 京成上野駅（京成上野駅 · 正面口 / Keisei Ueno Main Exit）· 41分钟 · ¥2,570 · 每20分钟一班</span></div>
+      <div class="info-row"><span class="info-icon">🚶</span><span class="info-label">换乘步行</span><span class="info-value">京成上野站步行至东武浅草站约8分钟（地面步行，沿浅草通り）</span></div>
+      <div class="info-row"><span class="info-icon">🚄</span><span class="info-label">SPACIA X</span><span class="info-value">東武浅草駅（東武浅草駅 · 1F 特急改札 / Tobu Asakusa 1F）→ 東武日光駅（東武日光駅 / Tobu Nikko）· 约1小时50分 · ¥3,840（特急券 ¥1,940 + 乘车券 ¥1,900）</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 SPACIA X 需提前预约：</strong><br>
+        官网：<a href="https://www.tobu.co.jp/spaciax/" target="_blank" style="color: var(--color-primary);">tobu.co.jp/spaciax</a><br>
+        建议出发前至少 3 天网上预约靠窗座位，旺季（红叶季/黄金周）建议提前 1 周以上。<br>
+        也可在東武浅草駅 1F 特急券窗口现场购买（有售罄风险）。
+      </div>
+    </div>
+  </div>
+
+  <!-- 交通方案 B -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🚆</span>
+      <span class="card-header-text">
+        <div class="card-header-title">交通方案 B：羽田机场出发</div>
+        <div class="card-header-sub">全程约 3 小时 · ~¥5,800</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="route-flow">
+        <span class="station">羽田空港（羽田空港 / Haneda Airport）</span>
+        <span class="arrow">→</span>
+        <span class="station">京急线 · 25分</span>
+        <span class="arrow">→</span>
+        <span class="station">品川（品川 / Shinagawa）</span>
+        <span class="arrow">→</span>
+        <span class="station">JR山手线 · 18分</span>
+        <span class="arrow">→</span>
+        <span class="station">上野（JR上野駅 · 浅草口 / JR Ueno Asakusa Exit）</span>
+        <span class="arrow">→</span>
+        <span class="station">步行8分至東武浅草駅</span>
+        <span class="arrow">→</span>
+        <span class="station">SPACIA X · 1h50m</span>
+        <span class="arrow">→</span>
+        <span class="station">東武日光駅</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 住宿 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🏨</span>
+      <span class="card-header-text">
+        <div class="card-header-title">住宿：日光温泉旅馆</div>
+        <div class="card-header-sub">一泊二食 · 日式房间 · 露天风吕</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <p>推荐入住 <strong>中禅寺湖</strong>（中禅寺湖 / Lake Chuzenji）或 <strong>鬼怒川温泉</strong>（鬼怒川温泉 / Kinugawa Onsen）区域的温泉旅馆。</p>
+
+      <div class="info-row"><span class="info-icon">🏨</span><span class="info-label">中禅寺湖</span><span class="info-value">距离华严瀑布近，第二天早晨可散步至湖边，安静、风景绝佳。推荐：<strong>日光アストリアホテル</strong>（Nikko Astoria Hotel）</span></div>
+      <div class="info-row"><span class="info-icon">🏨</span><span class="info-label">鬼怒川温泉</span><span class="info-value">温泉街规模更大，旅馆选择多。推荐：<strong>あさやホテル</strong>（Asaya Hotel）— 大型温泉旅馆，露天风吕种类丰富</span></div>
+      <div class="info-row"><span class="info-icon">💰</span><span class="info-label">预算</span><span class="info-value">一泊二食（含晚餐+早餐）约 ¥20,000-35,000 /人</span></div>
+
+      <div class="highlight-box">
+        <strong>⚠️ 重要：</strong>日光温泉旅馆数量有限，周末和红叶季（10月中-11月）极为抢手，建议提前 <strong>1-2个月</strong> 预订。<br>
+        预订网站：<a href="https://www.japanican.com/" target="_blank" style="color: var(--color-accent);">japanican.com</a> 或 <a href="https://travel.rakuten.co.jp/" target="_blank" style="color: var(--color-accent);">乐天旅行（楽天トラベル / Rakuten Travel）</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 晚餐 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🍜</span>
+      <span class="card-header-text">
+        <div class="card-header-title">晚餐：旅馆会席料理</div>
+        <div class="card-header-sub">日光的灵魂美食 — 汤波（湯波 / Yuba）</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <p>温泉旅馆的晚餐通常是 <strong>会席料理</strong>（会席料理 / Kaiseki），以当地食材为主。日光的名物是：</p>
+      <div class="info-row"><span class="info-icon">🫘</span><span class="info-label">湯波</span><span class="info-value">汤波（湯波 / Yuba）— 日光特产豆腐皮，比京都的汤叶更厚、更有嚼劲。会做成刺身、煮物、炸物等多种形式。</span></div>
+      <div class="info-row"><span class="info-icon">🐟</span><span class="info-label">鮎</span><span class="info-value">盐烤香鱼（鮎の塩焼き / Ayu Shioyaki）— 中禅寺湖和鬼怒川的淡水鱼</span></div>
+      <div class="info-row"><span class="info-icon">🍶</span><span class="info-label">日本酒</span><span class="info-value">日光当地清酒（地酒 / Jizake）— 推荐搭配会席料理</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Day 2 ===== -->
+<section class="section fade-in" id="day2">
+  <div class="section-header">
+    <span class="day-badge day-badge--d2">D2</span>
+    <div>
+      <div class="section-title">日光一日游</div>
+      <div class="section-subtitle">东照宫 → 华严瀑布 → 战场之原 → 傍晚返回东京</div>
+    </div>
+  </div>
+
+  <!-- 东照宫 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🏯</span>
+      <span class="card-header-text">
+        <div class="card-header-title">东照宫（東照宮 / Toshogu Shrine）</div>
+        <div class="card-header-sub">世界遗产 · 德川家康陵寝 · 日光最核心景点</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">4月-10月 8:00-17:00 / 11月-3月 8:00-16:00（最终入场：关闭前30分钟）</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">拝観料 ¥1,300（含阳明门/眠猫/本地堂鸣龙）· 宝物馆另需 ¥1,000 · 无需预约，现场购票</span></div>
+      <div class="info-row"><span class="info-icon">🚌</span><span class="info-label">交通</span><span class="info-value">东武日光站（東武日光駅）→ 东武巴士「世界遺産めぐり」2A号站台 · 约10分 · ¥320 · 在「東照宮表参道」下车步行5分</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">游览时间</span><span class="info-value">建议预留 2-2.5 小时</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>📸 拍照必看：</strong><br>
+        • <strong>阳明门</strong>（陽明門 / Yomeimon Gate）— 国宝级雕刻，508尊灵兽浮雕，日光最华丽的门<br>
+        • <strong>眠猫</strong>（眠り猫 / Sleeping Cat）— 左甚五郎雕刻的国宝木雕猫，位于坂下门<br>
+        • <strong>本地堂鸣龙</strong>（本地堂の鳴き龍 / Crying Dragon）— 天花板上的龙画，在龙头下方拍手会产生回音<br>
+        • <strong>三猿</strong>（三猿 / Three Wise Monkeys）— 非礼勿视、非礼勿言、非礼勿听，位于神厩舍
+      </div>
+
+      <div class="highlight-box">
+        <strong>⚠️ 建议早上 7:30 前抵达东照宫门口：</strong><br>
+        8点开门时第一批进入，可以拍到空无一人的阳明门。9点后旅行团大量涌入，照片里全是人头。早到的另一个好处是可以在宁静中感受神社氛围。
+      </div>
+    </div>
+  </div>
+
+  <!-- 华严瀑布 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">💧</span>
+      <span class="card-header-text">
+        <div class="card-header-title">华严瀑布（華厳滝 / Kegon Falls）</div>
+        <div class="card-header-sub">日本三大名瀑之一 · 97米高 · 中禅寺湖宣泄口</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">8:00-17:00（12月-2月 9:00-16:30）· 全年无休</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">电梯票</span><span class="info-value">观景台电梯往返 ¥570（电梯下降100米至观瀑台）</span></div>
+      <div class="info-row"><span class="info-icon">🚌</span><span class="info-label">交通</span><span class="info-value">东照宫表参道 → 东武巴士 · 约30分 · 在「中禅寺温泉」（中禅寺温泉 / Chuzenji Onsen）下车步行5分</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">停留时间</span><span class="info-value">建议 40 分钟</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">最佳机位</span><span class="info-value">观瀑台最下层平台，用广角仰拍瀑布全景。红叶季（10月中-11月初）瀑布+红叶绝景</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 贴士：</strong>华严瀑布旁边有「華厳の滝エレベーター」入口外的免费观景台，可以拍到瀑布上半段（不如下面震撼但可以快速一看）。电梯下去后有两个观景平台，下层更出片。
+      </div>
+    </div>
+  </div>
+
+  <!-- 战场之原 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🌿</span>
+      <span class="card-header-text">
+        <div class="card-header-title">战场之原（戦場ヶ原 / Senjogahara）</div>
+        <div class="card-header-sub">标高1400m的高原湿地 · 安静徒步 · 远眺男体山</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🥾</span><span class="info-label">徒步路线</span><span class="info-value">标准路线：赤沼 → 战场之原 → 汤滝（湯滝 / Yudaki Falls）· 约 2 小时 · 约 6km · 平坦木板路为主，难度低</span></div>
+      <div class="info-row"><span class="info-icon">🚌</span><span class="info-label">交通</span><span class="info-value">中禅寺温泉 → 东武巴士（往湯元温泉方向）· 约25分 · 在「赤沼」（赤沼 / Akanuma）下车即到徒步入口</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">看点</span><span class="info-value">湿地草原 + 白桦林 + 男体山（男体山 / Mt. Nantai）背景 · 6月为初夏新绿色，极为安静</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 时间管理：</strong>如果当天需赶回东京，可以选择只走赤沼→战场之原核心段（约40分），然后原路返回。全程走到汤滝需2小时+，加上巴士等车时间，会压缩回东京的时间。<br><br>
+        回东京交通：东武日光站 → SPACIA X 末班约 19:00 发，注意不要错过。
+      </div>
+    </div>
+  </div>
+
+  <!-- 日光午餐 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🍜</span>
+      <span class="card-header-text">
+        <div class="card-header-title">日光午餐推荐</div>
+        <div class="card-header-sub">汤波料理 · 东照宫周边</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🍽️</span><span class="info-label">推薦1</span><span class="info-value"><strong>明治の館</strong>（明治の館 / Meiji no Yakata）— 西式洋馆内的汤波料理 · 汤波御膳 ¥2,500 · 东照宫步行8分</span></div>
+      <div class="info-row"><span class="info-icon">🍽️</span><span class="info-label">推薦2</span><span class="info-value"><strong>日光ゆば亭</strong>（Nikko Yuba-tei）— 汤波怀石专门店 · 午市套餐 ¥2,000起 · 东武日光站步行5分</span></div>
+    </div>
+  </div>
+
+  <!-- 回东京 -->
+  <div class="transport-card">
+    <div style="font-weight:700; margin-bottom: 8px;">🚆 傍晚返回东京</div>
+    <div class="route-flow">
+      <span class="station">東武日光駅</span>
+      <span class="arrow">→</span>
+      <span class="station">SPACIA X · 1h50m</span>
+      <span class="arrow">→</span>
+      <span class="station">東武浅草駅</span>
+      <span class="arrow">→</span>
+      <span class="station">都内地铁至酒店</span>
+    </div>
+    <p style="font-size:0.82rem; color: var(--color-text-muted); margin-top: 8px;">夜宿东京（建议住新宿、上野或浅草区域，后续出行最便利）</p>
+  </div>
+</section>
+
+<!-- ===== Day 3 ===== -->
+<section class="section fade-in" id="day3">
+  <div class="section-header">
+    <span class="day-badge day-badge--d3">D3</span>
+    <div>
+      <div class="section-title">富士山近郊</div>
+      <div class="section-subtitle">河口湖风光 → 天上山缆车 → 温泉 → 傍晚回东京</div>
+    </div>
+  </div>
+
+  <!-- 前往河口湖 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🚆</span>
+      <span class="card-header-text">
+        <div class="card-header-title">东京 → 河口湖（河口湖 / Kawaguchiko）</div>
+        <div class="card-header-sub">推荐：新宿出发 · 高速巴士 约2小时</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚌</span><span class="info-label">高速巴士（推荐）</span><span class="info-value"><strong>新宿高速巴士总站</strong>（新宿バスタ / Shinjuku Bus Terminal · JR新宿駅南口 / JR Shinjuku South Exit · 4F）→ 河口湖站（河口湖駅 / Kawaguchiko Station）· 约2小时 · ¥2,200 · 需预约</span></div>
+      <div class="info-row"><span class="info-icon">🚄</span><span class="info-label">富士回游特急</span><span class="info-value">JR新宿駅 → 河口湖駅 · 约1小时50分 · ¥4,130（指定席）· 每日班次有限</span></div>
+      <div class="info-row"><span class="info-icon">🔗</span><span class="info-label">巴士预约</span><span class="info-value"><a href="https://highway-buses.jp/" target="_blank" style="color: var(--color-primary);">highway-buses.jp</a>（高速バスネット）· 建议提前预约，尤其是周末和节假日</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 建议坐早上 7:00-7:30 出发的巴士</strong>，9点前后抵达河口湖。上午光线最适合拍富士山（逆光少），下午富士山容易被云遮住。
+      </div>
+    </div>
+  </div>
+
+  <!-- 河口湖观光 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🗻</span>
+      <span class="card-header-text">
+        <div class="card-header-title">河口湖周游 &amp; 天上山缆车</div>
+        <div class="card-header-sub">经典富士山观赏路线</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚌</span><span class="info-label">周游巴士</span><span class="info-value">河口湖駅前 1号站台 → 「河口湖周遊バス」（Red Line / レッドライン）· 每15分一班 · 一日券 ¥1,500（含富士五湖区域）</span></div>
+      <div class="info-row"><span class="info-icon">🏞️</span><span class="info-label">大石公园</span><span class="info-value">（大石公園 / Oishi Park）· 巴士约20分 · 免费 · 河口湖北岸最佳富士山拍摄点 · 6月薰衣草季</span></div>
+      <div class="info-row"><span class="info-icon">🚡</span><span class="info-label">天上山缆车</span><span class="info-value">（天上山パノラマロープウェイ / Mt. Tenjo Ropeway）· 巴士「遊覧船・ロープウェイ入口」下 · 往返 ¥1,000 · 9:00-17:00 · 山顶可拍富士山+河口湖全景</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>📸 最佳拍摄顺序：</strong><br>
+        1. 上午先到大石公园（光线从背后照向富士山）<br>
+        2. 然后坐缆车到天上山（上午云少，看到富士山概率更高）<br>
+        3. 中午在河口湖駅周边午餐
+      </div>
+    </div>
+  </div>
+
+  <!-- 日归温泉 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">♨️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">日归温泉（日帰り温泉 / Day Onsen）</div>
+        <div class="card-header-sub">边泡温泉边看富士山</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">♨️</span><span class="info-label">推荐1</span><span class="info-value"><strong>富士山温泉 湯けむり展望館</strong>（Fujiyama Onsen Yukemuri Tenbo-kan）— 露天风吕正对富士山 · ¥1,500 · 河口湖駅乘巴士15分</span></div>
+      <div class="info-row"><span class="info-icon">♨️</span><span class="info-label">推荐2</span><span class="info-value"><strong>風の湯</strong>（Kaze no Yu）— 河口湖北岸 · 露天风吕+富士山 · ¥1,600 · 大石公园旁</span></div>
+    </div>
+  </div>
+
+  <!-- 回东京 -->
+  <div class="transport-card">
+    <div style="font-weight:700; margin-bottom: 8px;">🚌 傍晚返回东京（新宿）</div>
+    <div class="route-flow">
+      <span class="station">河口湖駅</span>
+      <span class="arrow">→</span>
+      <span class="station">高速巴士 · 2小时</span>
+      <span class="arrow">→</span>
+      <span class="station">新宿バスタ（新宿駅南口 / Shinjuku South Exit）</span>
+      <span class="arrow">→</span>
+      <span class="station">都内地铁至酒店</span>
+    </div>
+    <p style="font-size:0.82rem; color: var(--color-text-muted); margin-top: 8px;">建议预约 16:00-17:00 的回程巴士，晚上回到东京正好吃晚饭</p>
+  </div>
+</section>
+
+<!-- ===== Day 4 ===== -->
+<section class="section fade-in" id="day4">
+  <div class="section-header">
+    <span class="day-badge day-badge--d4">D4</span>
+    <div>
+      <div class="section-title">镰仓一日游</div>
+      <div class="section-subtitle">江之电 → 高德院大佛 → 鹤冈八幡宫 → 小町通</div>
+    </div>
+  </div>
+
+  <!-- 前往镰仓 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🚆</span>
+      <span class="card-header-text">
+        <div class="card-header-title">东京 → 镰仓（鎌倉 / Kamakura）</div>
+        <div class="card-header-sub">新宿出发 · 小田急 + 江之电 约1小时</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">推荐套票</span><span class="info-value"><strong>江之岛·镰仓周游券</strong>（江の島・鎌倉フリーパス / Enoshima-Kamakura Freepass）· ¥1,640 · 含新宿↔藤泽往返 + 江之电无限次乘坐</span></div>
+      <div class="info-row"><span class="info-icon">📍</span><span class="info-label">购买地点</span><span class="info-value">小田急线 新宿駅西口（新宿駅西口 · 小田急線改札 / Odakyu Shinjuku West Exit）· 小田急旅游服务中心（小田急トラベルサービスセンター）</span></div>
+
+      <div class="route-flow">
+        <span class="station">新宿（新宿 / Shinjuku）</span>
+        <span class="arrow">→</span>
+        <span class="station">小田急线 · 急行 · 55分</span>
+        <span class="arrow">→</span>
+        <span class="station">藤泽（藤沢 / Fujisawa）</span>
+        <span class="arrow">→</span>
+        <span class="station">换乘江之电（江ノ電 / Enoden）</span>
+        <span class="arrow">→</span>
+        <span class="station">镰仓各站</span>
+      </div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 藤泽站换乘：</strong>小田急藤泽站出改札后，按「江ノ電」指示牌走到2F连廊，步行约3分钟至江之电藤泽站。江之电是路面电车，车身绿色，很好辨认。
+      </div>
+    </div>
+  </div>
+
+  <!-- 江之电 + 镰仓高校前 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🚋</span>
+      <span class="card-header-text">
+        <div class="card-header-title">江之电 &amp; 镰仓高校前</div>
+        <div class="card-header-sub">灌篮高手经典场景 · 海边的路面电车</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">江之电一日券</span><span class="info-value">（江ノ電1日乗車券「のりおりくん」/ Enoden Day Pass）· ¥800 · 江之电各站自动售票机可购 · 单独购买（如不使用小田急周游券）</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">镰仓高校前</span><span class="info-value">（鎌倉高校前駅 / Kamakura Kokomae Station）— 灌篮高手片头曲中樱木花道与晴子挥手的经典平交道口</span></div>
+
+      <div class="highlight-box">
+        <strong>⚠️ 拍照注意事项：</strong><br>
+        镰仓高校前站的平交道口人流量极大，<strong>建议早上 8:30 前抵达</strong>才能拍到无人的画面。9点后基本排队拍照。<br>
+        <strong>禁止在马路中间停留拍照！</strong>该路口车辆通行频繁，当地已设置警示牌。<br>
+        替代机位：从镰仓高校前往西步行5分钟的「腰越」区域，有类似的平交道口且人少很多。
+      </div>
+    </div>
+  </div>
+
+  <!-- 高德院大佛 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🗿</span>
+      <span class="card-header-text">
+        <div class="card-header-title">高德院大佛（高徳院大仏 / Kotoku-in Great Buddha）</div>
+        <div class="card-header-sub">国宝 · 阿弥陀如来坐像 · 高13.35m · 1252年铸造</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">4月-9月 8:00-17:30 / 10月-3月 8:00-17:00 · 全年无休</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">¥300（仅参拜）· ¥500 含大佛内部进入（大仏胎内 / Inside the Buddha）</span></div>
+      <div class="info-row"><span class="info-icon">🚃</span><span class="info-label">最近站</span><span class="info-value">江之电「長谷駅」（長谷駅 / Hase Station）步行7分 · 出站沿参道直走即达</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">建议抵达</span><span class="info-value">早上 9:00 前</span></div>
+    </div>
+  </div>
+
+  <!-- 鹤冈八幡宫 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">⛩️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">鹤冈八幡宫（鶴岡八幡宮 / Tsurugaoka Hachimangu）</div>
+        <div class="card-header-sub">镰仓的象征 · 源赖朝建立的武家守护神社</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">境内自由参拜（全天）· 本殿 6:00-21:00 · 宝物殿 9:00-16:30</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">境内免费 · 宝物殿 ¥500</span></div>
+      <div class="info-row"><span class="info-icon">🚃</span><span class="info-label">最近站</span><span class="info-value">江之电「鎌倉駅」（鎌倉駅 / Kamakura Station）东口（東口 / East Exit）· 步行10分沿若宫大路（若宮大路 / Wakamiya-oji）直走</span></div>
+    </div>
+  </div>
+
+  <!-- 小町通 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🍡</span>
+      <span class="card-header-text">
+        <div class="card-header-title">小町通 &amp; 午餐（小町通り / Komachi-dori）</div>
+        <div class="card-header-sub">镰仓最热闹的商店街 · 吃遍镰仓名物</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🍘</span><span class="info-label">必吃1</span><span class="info-value"><strong>镰仓炸虾饼</strong>（鎌倉海老煎餅 / Kamakura Ebi Senbei）— 整只虾压成的薄脆饼 · 丸焼き海老せんべい</span></div>
+      <div class="info-row"><span class="info-icon">🍵</span><span class="info-label">必吃2</span><span class="info-value"><strong>抹茶冰淇淋</strong>（抹茶ソフトクリーム / Matcha Soft Cream）— 小町通多家茶屋有售</span></div>
+      <div class="info-row"><span class="info-icon">🍜</span><span class="info-label">午餐推荐</span><span class="info-value"><strong>鎌倉釜飯 かまくら</strong>（Kamakura Kamameshi）— 镰仓传统釜饭（釜飯 / Kamameshi）· ¥1,500起 · 小町通中段</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Day 5 ===== -->
+<section class="section fade-in" id="day5">
+  <div class="section-header">
+    <span class="day-badge day-badge--d5">D5</span>
+    <div>
+      <div class="section-title">东京潮流 &amp; 建筑美学</div>
+      <div class="section-subtitle">明治神宫 → 新国立竞技场 → 原宿/表参道 → 涩谷</div>
+    </div>
+  </div>
+
+  <!-- 明治神宫 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🌳</span>
+      <span class="card-header-text">
+        <div class="card-header-title">明治神宫（明治神宮 / Meiji Jingu）</div>
+        <div class="card-header-sub">东京最大的都市森林 · 供奉明治天皇与昭宪皇太后</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">日出-日落（随月份变化 · 6月约 5:00-18:00）· 全年无休</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">境内免费 · 御苑（御苑 / Inner Garden）¥500 · 宝物殿（宝物殿 / Treasure Museum）¥1,000</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>原宿駅</strong>（原宿駅 · 表参道口 / Harajuku Sta. Omotesando Exit）· JR山手线 · 出站即达明治神宫南参道入口</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">备选站</span><span class="info-value"><strong>明治神宮前駅</strong>（明治神宮前〈原宿〉駅 · 2番出口 / Meiji-jingumae Sta. Exit 2）· 东京地铁千代田线/副都心线 · 步行1分至南参道</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">建议抵达</span><span class="info-value">早上 8:00 前 · 此时人极少，可以听到森林中的鸟鸣和踩碎石的声音</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">拍照</span><span class="info-value">南参道入口的巨大鸟居（日本最大木造鸟居）· 本殿前的夫妇楠（夫妇楠 / Meoto Kusunoki）· 清酒樽墙（日本酒樽 / Sake Barrels）</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">游览时间</span><span class="info-value">约1-1.5小时</span></div>
+    </div>
+  </div>
+
+  <!-- 新国立竞技场 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🏟️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">新国立竞技场（新国立競技場 / Japan National Stadium）</div>
+        <div class="card-header-sub">隈研吾设计 · 2020东京奥运会主场馆 · 木与绿的建筑</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>国立競技場駅</strong>（国立競技場駅 · A3出口 / Kokuritsu Kyogijo Sta. Exit A3）· 都营大江户线 · 出站即达</span></div>
+      <div class="info-row"><span class="info-icon">🚶</span><span class="info-label">步行也可</span><span class="info-value">从明治神宫南参道步行至竞技场约15分，沿途经过明治神宫外苑的银杏并木</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">见学Tour</span><span class="info-value"><strong>スタジアムツアー</strong>（Stadium Tour）· 成人 ¥1,800 · 约60分钟 · 含选手更衣室/跑道/贵宾席</span></div>
+      <div class="info-row"><span class="info-icon">🔗</span><span class="info-label">预约网站</span><span class="info-value"><a href="https://www.japan-sports.or.jp/stadium/tour/" target="_blank" style="color: var(--color-primary);">japan-sports.or.jp/stadium/tour</a> · 建议提前 1 周预约 · 日语/英语 tour 可选</span></div>
+      <div class="info-row"><span class="info-icon">🏗️</span><span class="info-label">建筑看点</span><span class="info-value">隈研吾标志性的木格栅屋檐（使用全国47都道府县的杉木）· 「森林中的体育场」理念 · 屋檐下回廊的通风设计（自然风+草坪冷却）· 5层环形空中散步道「天空の杜」</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>⚽ 足球迷必看：</strong>这里是2020东京奥运开闭幕式场地，也是日本国家队主场。如果有J联赛或国家队比赛日，强烈建议买票看一场！比赛日没有见学tour。
+      </div>
+    </div>
+  </div>
+
+  <!-- 原宿表参道涩谷 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🛍️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">原宿 → 表参道 → 涩谷</div>
+        <div class="card-header-sub">东京最潮步行路线 · 约2km可步行完成</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">👟</span><span class="info-label">路线</span><span class="info-value">原宿竹下通（竹下通り / Takeshita-dori）→ 表参道（表参道 / Omotesando）→ 猫街（キャットストリート / Cat Street）→ 涩谷（渋谷 / Shibuya）· 步行+逛约2-3小时</span></div>
+      <div class="info-row"><span class="info-icon">📍</span><span class="info-label">竹下通</span><span class="info-value">原宿駅竹下口出站即达 · 可丽饼（クレープ / Crepe）街 · 年轻潮流发源地</span></div>
+      <div class="info-row"><span class="info-icon">📍</span><span class="info-label">表参道</span><span class="info-value">东京的香榭丽舍 · 建筑巡礼（安藤忠雄/伊东丰雄/隈研吾设计的旗舰店）</span></div>
+    </div>
+  </div>
+
+  <!-- 涩谷Sky -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🌇</span>
+      <span class="card-header-text">
+        <div class="card-header-title">涩谷 Sky（渋谷スカイ / Shibuya Sky）</div>
+        <div class="card-header-sub">涩谷上空229m · 360°露天观景台 · 东京最佳日落</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">10:00-22:30（最终入场 21:20）· 无定休日</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">网上预约 ¥2,500 / 当日窗口 ¥3,000（窗口票常售罄）</span></div>
+      <div class="info-row"><span class="info-icon">🔗</span><span class="info-label">预约网站</span><span class="info-value"><a href="https://www.shibuya-scramble-square.com/sky/" target="_blank" style="color: var(--color-primary);">shibuya-scramble-square.com/sky</a> · 建议提前 2 周预约 · 日落时段（16:00-17:00入场）最抢手</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>渋谷駅</strong>（渋谷駅 · 宮益坂口 / Shibuya Sta. Miyamasuzaka Exit）· 渋谷スクランブルスクエア（Shibuya Scramble Square）14F入口</span></div>
+
+      <div class="highlight-box">
+        <strong>⚠️ 重要：</strong>涩谷Sky必须提前网上预约！日落时段（16:00-17:00）的票通常在<strong>2周前就卖完</strong>。如果约不到日落时段，夜间（18:00后）也很震撼——东京夜景+脚下涩谷十字路口的霓虹海洋。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Day 6 ===== -->
+<section class="section fade-in" id="day6">
+  <div class="section-header">
+    <span class="day-badge day-badge--d6">D6</span>
+    <div>
+      <div class="section-title">东京传统 &amp; 小众秘境</div>
+      <div class="section-subtitle">浅草寺 → 晴空塔 → 上野公园 → 根津神社 → 谷中银座</div>
+    </div>
+  </div>
+
+  <!-- 浅草寺 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">⛩️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">浅草寺（浅草寺 / Senso-ji）</div>
+        <div class="card-header-sub">东京最古老寺庙 · 雷门与仲见世通</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">本堂 6:00-17:00（10月-3月 6:30-17:00）· 境内全天开放 · 全年无休</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">门票</span><span class="info-value">免费</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>浅草駅</strong>（浅草駅 · 1番出口 / Asakusa Sta. Exit 1）· 东京地铁银座线 · 出站步行1分至雷门</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">备选站</span><span class="info-value"><strong>浅草駅</strong>（浅草駅 · A4出口 / Asakusa Sta. Exit A4）· 都营浅草线 · 步行3分</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">建议抵达</span><span class="info-value">早上 <strong>7:30 前</strong> · 此时雷门和仲见世通几乎没人，可以拍到干净的雷门+本堂画面。仲见世通店铺大多 9:00-10:00 才开门</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">拍照</span><span class="info-value">雷门（雷門 / Kaminarimon）正面 · 仲见世通（仲見世通り / Nakamise-dori）望向本堂 · 本堂前的大提灯 · 五重塔</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 浅草寺的正确参拜顺序：</strong><br>
+        雷门 → 仲见世通（商店街）→ 宝藏门（宝蔵門 / Hozomon）→ 本堂前净手 → 本堂参拜 → 浅草神社（浅草神社 / Asakusa Shrine，在右侧）→ 从西侧的伝法院通（でんぼういん通り / Denboin-dori）离开，这条小巷人少且有江户风情
+      </div>
+    </div>
+  </div>
+
+  <!-- 晴空塔 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🗼</span>
+      <span class="card-header-text">
+        <div class="card-header-title">晴空塔（東京スカイツリー / Tokyo Skytree）</div>
+        <div class="card-header-sub">世界第一高塔 · 634m · 东京全景</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">10:00-22:00（最终入场 21:00）· 全年无休</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">天望甲板</span><span class="info-value">（天望デッキ / Tembo Deck · 350m）· 网上预约 ¥2,100 / 当日 ¥2,700</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">天望回廊</span><span class="info-value">（天望回廊 / Tembo Galleria · 450m）· 需在天望甲板另购 ¥1,300 · 合计约 ¥3,400-4,000</span></div>
+      <div class="info-row"><span class="info-icon">🔗</span><span class="info-label">预约网站</span><span class="info-value"><a href="https://www.tokyo-skytree.jp/" target="_blank" style="color: var(--color-primary);">tokyo-skytree.jp</a> · 建议提前 3 天预约 · 可选中文界面</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">交通</span><span class="info-value">浅草寺步行15分（沿隅田川走，可顺便看河景+金色大便雕塑）· 或 東武スカイツリーライン「とうきょうスカイツリー駅」（東京晴空塔站 · 正面口 / Tokyo Skytree Sta. Front Exit）</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 买天望甲板就够了吗？</strong>天望甲板（350m）已经可以360°俯瞰东京。天望回廊（450m）是多加一个螺旋上升的玻璃走廊，视野更高但差价 ¥1,300。如果天气不够晴朗可以不买回廊。晴空塔最佳观赏时段是日落前1小时上去，待到天黑——一次看两种景色。
+      </div>
+    </div>
+  </div>
+
+  <!-- 上野公园 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🏛️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">上野公园（上野恩賜公園 / Ueno Park）</div>
+        <div class="card-header-sub">文化之森 · 东京最集中的博物馆群</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>上野駅</strong>（上野駅 · 公園口 / JR Ueno Sta. Park Exit）· 出站即达公园入口</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">公园</span><span class="info-value">免费 · 全天开放</span></div>
+
+      <div style="margin-top: 12px; font-weight: 600; font-size: 0.88rem;">博物馆三选一（时间有限建议只逛一个）：</div>
+      <div class="info-row"><span class="info-icon">🥇</span><span class="info-label">推荐</span><span class="info-value"><strong>东京国立博物馆</strong>（東京国立博物館 / Tokyo National Museum）· ¥1,000 · 9:30-17:00 · 周一休馆 · 日本最大最权威的博物馆 · 本馆+平成馆+东洋馆+法隆寺宝物馆 · 建议留2小时</span></div>
+      <div class="info-row"><span class="info-icon">🥈</span><span class="info-label">备选</span><span class="info-value"><strong>国立西洋美术馆</strong>（国立西洋美術館 / National Museum of Western Art）· ¥500 · 9:30-17:30 · 周一休馆 · 勒·柯布西耶设计的世界遗产建筑 · 藏有罗丹雕塑+莫奈/雷诺阿</span></div>
+    </div>
+  </div>
+
+  <!-- 根津神社 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🦊</span>
+      <span class="card-header-text">
+        <div class="card-header-title">根津神社（根津神社 / Nezu Shrine）</div>
+        <div class="card-header-sub">杜鹃花名胜 · 千本鸟居 · 东京最安静的神社之一</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">境内全天开放 · 社务所 9:00-17:00 · 免费</span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">交通</span><span class="info-value"><strong>根津駅</strong>（根津駅 · 1番出口 / Nezu Sta. Exit 1）· 东京地铁千代田线 · 步行5分 · 沿「根津神社参道」指示牌走</span></div>
+      <div class="info-row"><span class="info-icon">🚶</span><span class="info-label">步行也可</span><span class="info-value">从上野公园不忍池步行至根津神社约20分，途经东京大学校园</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">千本鸟居</span><span class="info-value">根津神社的乙女稻荷神社（乙女稲荷神社 / Otome Inari Shrine）有一条约100座红色鸟居组成的隧道，规模虽不及京都伏见稻荷大社（伏見稲荷大社 / Fushimi Inari Taisha）的千本鸟居（约10,000座），但人极少，可以拍到空无一人的鸟居隧道——这是京都完全做不到的</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 根津 vs 伏见稻荷：</strong>如果你之后还会去京都，伏见稻荷的规模是碾压级的。但在关东行程中，根津神社的鸟居隧道是独一无二的替代体验，且位于安静的谷根千（谷根千 / Yanaka-Nezu-Sendagi）下町区域，能感受到最真实的东京老街区氛围。
+      </div>
+    </div>
+  </div>
+
+  <!-- 谷中银座 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🏮</span>
+      <span class="card-header-text">
+        <div class="card-header-title">谷中银座（谷中銀座 / Yanaka Ginza）</div>
+        <div class="card-header-sub">东京最后的下町商店街 · 昭和风情 · 夕阳名所</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚶</span><span class="info-label">交通</span><span class="info-value">根津神社步行10分到达 · 或 JR日暮里駅（日暮里駅 · 南口 / Nippori Sta. South Exit）步行5分</span></div>
+      <div class="info-row"><span class="info-icon">🍘</span><span class="info-label">必吃</span><span class="info-value"><strong>メンチカツ</strong>（炸肉饼 / Menchi Katsu）— 肉のすずき（Suzuki Meat Shop）· ¥300 · 外脆内多汁 · 被多家日本电视台报道</span></div>
+      <div class="info-row"><span class="info-icon">📸</span><span class="info-label">最佳机位</span><span class="info-value">谷中银座入口的「夕やけだんだん」台阶（夕阳阶梯 / Yuyake Dandan）· 黄昏时分从台阶上往下拍商店街+夕阳</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Day 7 ===== -->
+<section class="section fade-in" id="day7">
+  <div class="section-header">
+    <span class="day-badge day-badge--d7">D7</span>
+    <div>
+      <div class="section-title">美食购物 &amp; 返程</div>
+      <div class="section-subtitle">丰洲市场 → 银座 → 前往机场</div>
+    </div>
+  </div>
+
+  <!-- 丰洲市场 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🐟</span>
+      <span class="card-header-text">
+        <div class="card-header-title">丰洲市场（豊洲市場 / Toyosu Market）</div>
+        <div class="card-header-sub">筑地市场后继者 · 世界最大鱼市场 · 寿司早餐</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">⏰</span><span class="info-label">开放时间</span><span class="info-value">一般区域 5:00-17:00 · 大部分餐饮店 7:00-14:00 · 周日/节假日大部分休市（需确认）</span></div>
+      <div class="info-row"><span class="info-icon">🐟</span><span class="info-label">金枪鱼拍卖</span><span class="info-value">（マグロせり / Tuna Auction）· 约 5:30-6:30 · <strong>见学需网上预约</strong>（免费但名额极少）· 预约网站：<a href="https://www.shijou.metro.tokyo.lg.jp/toyosu/" target="_blank" style="color: var(--color-primary);">shijou.metro.tokyo.lg.jp/toyosu</a></span></div>
+      <div class="info-row"><span class="info-icon">🚉</span><span class="info-label">最近站</span><span class="info-value"><strong>市場前駅</strong>（市場前駅 · 出口即连廊 / Shijo-mae Sta.）· 百合海鸥线（ゆりかもめ / Yurikamome）· 从新桥（新橋 / Shimbashi）出发约25分</span></div>
+
+      <div class="highlight-box">
+        <strong>⚠️ 金枪鱼拍卖见学：</strong>必须提前在线预约！每天仅限约100人，通常在开放预约后几分钟内被抢光。预约窗口为参观日前一个月的最后一个周三（日本时间10:00开放）。如果约不到，可以去<strong>筑地场外市场</strong>（築地場外市場 / Tsukiji Outer Market）吃饭+逛——筑地的零售/餐饮区仍然在原址，氛围更好。
+      </div>
+    </div>
+  </div>
+
+  <!-- 寿司早餐 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🍣</span>
+      <span class="card-header-text">
+        <div class="card-header-title">寿司早餐：寿司大 vs 大和寿司</div>
+        <div class="card-header-sub">丰洲市场最著名的两家排队名店</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🍣</span><span class="info-label">寿司大</span><span class="info-value">（寿司大 / Sushidai）· 丰洲市场 水产仲卸栋 3F · 6:00-14:00 · おまかせ（Omakase / 主厨推荐）套餐约 ¥4,500-6,000 · 排队通常 2-4 小时</span></div>
+      <div class="info-row"><span class="info-icon">🍣</span><span class="info-label">大和寿司</span><span class="info-value">（大和寿司 / Daiwa Sushi）· 同楼层 · 5:30-14:00 · 套餐约 ¥4,000-5,500 · 排队约 1.5-3 小时</span></div>
+
+      <div class="highlight-box highlight-box--info">
+        <strong>💡 不想排队？</strong>丰洲市场 3F 其他寿司店（如 大和 旁边的几家）品质同样极好且排队时间短（30分-1小时）。或者直接去<strong>筑地场外市场</strong>（築地場外市場 / Tsukiji Outer Market）——从丰洲坐百合海鸥线15分到新桥转地铁，筑地仍然是东京最佳美食街，有数百家店铺。
+      </div>
+    </div>
+  </div>
+
+  <!-- 银座 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🛍️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">银座（銀座 / Ginza）</div>
+        <div class="card-header-sub">东京最高级购物区 · 最后的手信采购</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🛍️</span><span class="info-label">推荐</span><span class="info-value"><strong>銀座三越</strong>（Ginza Mitsukoshi）· B1F/B2F 食品层（デパ地下 / Depachika）买伴手礼（東京ばな奈 / Tokyo Banana · ひよこ / Hiyoko · 抹茶零食）</span></div>
+      <div class="info-row"><span class="info-icon">🛍️</span><span class="info-label">推荐</span><span class="info-value"><strong>ドン・キホーテ 銀座本館</strong>（Don Quijote Ginza）· 24小时 · 药妆+零食+杂货一站式采购</span></div>
+      <div class="info-row"><span class="info-icon">🛍️</span><span class="info-label">推荐</span><span class="info-value"><strong>UNIQLO 銀座店</strong>（12层旗舰店）· 日本价格比国内便宜30-40%</span></div>
+    </div>
+  </div>
+
+  <!-- 前往机场 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">✈️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">前往机场</div>
+        <div class="card-header-sub">成田 vs 羽田 · 根据航班选择</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">✈️</span><span class="info-label">成田 N'EX</span><span class="info-value"><strong>成田特快</strong>（成田エクスプレス / N'EX）· 東京駅（東京駅 · 丸の内地下中央口 / Tokyo Sta. Marunouchi Underground Central Exit）→ 成田空港 · 约55分 · ¥3,070（指定席）· 每30分一班</span></div>
+      <div class="info-row"><span class="info-icon">✈️</span><span class="info-label">成田 Skyliner</span><span class="info-value"><strong>Skyliner</strong> · 京成上野駅（京成上野駅 · 正面口 / Keisei Ueno Main Exit）→ 成田空港 · 约41分 · ¥2,570 · 每20分一班</span></div>
+      <div class="info-row"><span class="info-icon">✈️</span><span class="info-label">羽田</span><span class="info-value"><strong>东京单轨电车</strong>（東京モノレール / Tokyo Monorail）· 浜松町駅（浜松町駅 / Hamamatsucho Sta.）→ 羽田空港 · 约20分 · ¥520</span></div>
+      <div class="info-row"><span class="info-icon">✈️</span><span class="info-label">羽田</span><span class="info-value"><strong>京急线</strong> · 品川駅（品川駅 / Shinagawa Sta.）→ 羽田空港 · 约15分 · ¥330</span></div>
+      <div class="info-row"><span class="info-icon">⏱️</span><span class="info-label">建议</span><span class="info-value">国际航班提前2小时抵达机场；银座到东京站地铁约5分钟，到成田约1小时</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 实用信息 ===== -->
+<section class="section fade-in" id="info">
+  <div class="section-header">
+    <span class="day-badge">ℹ️</span>
+    <div>
+      <div class="section-title">实用信息</div>
+      <div class="section-subtitle">交通卡 · 网络 · 天气 · 日语 · 紧急联络</div>
+    </div>
+  </div>
+
+  <!-- 交通卡 -->
+  <div class="card open">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">💳</span>
+      <span class="card-header-text">
+        <div class="card-header-title">交通卡券指南</div>
+        <div class="card-header-sub">Suica · Welcome Suica · Tokyo Subway Ticket</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">📱</span><span class="info-label">Suica</span><span class="info-value"><strong>iPhone用户直接在钱包App中添加Suica</strong>（钱包 → + → 交通卡 → Suica）· 用银联/Apple Pay充值 · 无需实体卡 · 全日本通用（地铁/JR/巴士/便利店/自动贩卖机）<br>Android 用户需购买实体 Welcome Suica（羽田/成田/大站均有售）· 押金 ¥500 · 充值使用</span></div>
+      <div class="info-row"><span class="info-icon">🎫</span><span class="info-label">Tokyo Subway</span><span class="info-value"><strong>Tokyo Subway 72小时券</strong> · ¥1,500（72小时内东京地铁+都营地铁无限乘）· 如果一天坐地铁3次以上就值 · 机场和Bic Camera等可买 · 注意：<strong>不能坐JR山手线和私铁</strong></span></div>
+      <div class="info-row"><span class="info-icon">💡</span><span class="info-label">建议</span><span class="info-value">一张 Suica 走天下就够了。Tokyo Subway Ticket 虽然便宜但要计算路线避开JR，费脑子。你的行程中 Day5-7 都在东京市内，每日地铁费约 ¥600-1,000，不一定划算。</span></div>
+    </div>
+  </div>
+
+  <!-- 网络 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">📶</span>
+      <span class="card-header-text">
+        <div class="card-header-title">上网：eSIM vs 随身WiFi</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">📱</span><span class="info-label">eSIM（推荐）</span><span class="info-value">Airalo / Ubigi / 亿点连接 · 7天 3-5GB 约 ¥50-80人民币 · 即买即用 · 无需换卡 · 手机需支持eSIM（iPhone XS及之后均支持）</span></div>
+      <div class="info-row"><span class="info-icon">📡</span><span class="info-label">随身WiFi</span><span class="info-value">适合多人共享 · 约 ¥25-40/天 · 需充电+携带额外设备 · 机场取还 · 多人出行更划算</span></div>
+    </div>
+  </div>
+
+  <!-- 天气 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🌤️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">6月天气 &amp; 穿衣</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🌡️</span><span class="info-label">气温</span><span class="info-value">东京6月 18°C-26°C · 日光比东京低约5°C（13°C-21°C，海拔高）· 河口湖比东京低约4°C</span></div>
+      <div class="info-row"><span class="info-icon">🌧️</span><span class="info-label">梅雨</span><span class="info-value">6月是日本梅雨季（梅雨 / Tsuyu）· 东京平均降雨日约12天 · 多为间歇性小雨，很少整天暴雨</span></div>
+      <div class="info-row"><span class="info-icon">👕</span><span class="info-label">穿衣</span><span class="info-value"><strong>短袖+薄外套</strong>（东京市区）· 日光/河口湖带<strong>一件卫衣或防风外套</strong> · 务必带<strong>折叠伞</strong> · 鞋子选<strong>舒适防水</strong>的（每天步行 15,000-25,000 步）</span></div>
+    </div>
+  </div>
+
+  <!-- 日语 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🗣️</span>
+      <span class="card-header-text">
+        <div class="card-header-title">常用日语短句</div>
+        <div class="card-header-sub">点餐 · 问路 · 购物 · 礼貌用语</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <table style="width:100%; font-size:0.84rem;">
+        <thead><tr><th style="text-align:left; padding:6px 8px; border-bottom:1px solid var(--color-border);">场景</th><th style="text-align:left; padding:6px 8px; border-bottom:1px solid var(--color-border);">日文</th><th style="text-align:left; padding:6px 8px; border-bottom:1px solid var(--color-border);">读音 / 中文</th></tr></thead>
+        <tbody>
+          <tr><td style="padding:6px 8px;">谢谢</td><td style="padding:6px 8px;">ありがとうございます</td><td style="padding:6px 8px;">Arigato gozaimasu</td></tr>
+          <tr><td style="padding:6px 8px;">不好意思/打扰</td><td style="padding:6px 8px;">すみません</td><td style="padding:6px 8px;">Sumimasen（万能词：叫服务员/问路/道歉均可用）</td></tr>
+          <tr><td style="padding:6px 8px;">请给我这个</td><td style="padding:6px 8px;">これをください</td><td style="padding:6px 8px;">Kore o kudasai（指着菜单说）</td></tr>
+          <tr><td style="padding:6px 8px;">好吃！</td><td style="padding:6px 8px;">美味しい！</td><td style="padding:6px 8px;">Oishii!</td></tr>
+          <tr><td style="padding:6px 8px;">结账</td><td style="padding:6px 8px;">お会計お願いします</td><td style="padding:6px 8px;">O-kaikei onegai shimasu</td></tr>
+          <tr><td style="padding:6px 8px;">在哪里？</td><td style="padding:6px 8px;">〜はどこですか？</td><td style="padding:6px 8px;">~ wa doko desu ka?</td></tr>
+          <tr><td style="padding:6px 8px;">有中文菜单吗？</td><td style="padding:6px 8px;">中国語メニューはありますか？</td><td style="padding:6px 8px;">Chugoku-go menu wa arimasu ka?</td></tr>
+          <tr><td style="padding:6px 8px;">可以拍照吗？</td><td style="padding:6px 8px;">写真を撮ってもいいですか？</td><td style="padding:6px 8px;">Shashin o tottemo ii desu ka?</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 紧急 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span class="card-header-icon">🆘</span>
+      <span class="card-header-text">
+        <div class="card-header-title">紧急联系方式</div>
+      </span>
+      <span class="card-arrow">▶</span>
+    </div>
+    <div class="card-body">
+      <div class="info-row"><span class="info-icon">🚔</span><span class="info-label">报警</span><span class="info-value">110（警察 / Police）</span></div>
+      <div class="info-row"><span class="info-icon">🚑</span><span class="info-label">急救/消防</span><span class="info-value">119（救急 / 消防 / Ambulance &amp; Fire）</span></div>
+      <div class="info-row"><span class="info-icon">🇨🇳</span><span class="info-label">中国大使馆</span><span class="info-value">03-3403-3388 · 東京都港区元麻布3-4-33（24小时领事保护：090-7835-2685）</span></div>
+      <div class="info-row"><span class="info-icon">🏥</span><span class="info-label">多语言医疗</span><span class="info-value">东京都医疗信息服务（ひまわり / Himawari）· 03-5285-8181 · 中/英/韩/西/泰语对应 · 帮助查找可外语就诊的医院</span></div>
+      <div class="info-row"><span class="info-icon">📞</span><span class="info-label">旅游热线</span><span class="info-value">Japan Visitor Hotline · 050-3816-2787 · 24小时 · 中/英/韩语 · 旅游咨询/紧急帮助</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <p>🗾 关东7日经典观光攻略 · Made with ❤️</p>
+  <p style="margin-top: 4px;">数据来源：各景点官网 / 东武铁道 / JR东日本 / 东京都交通局</p>
+  <p style="margin-top: 4px;">最后更新：2025年6月 · 出行前请确认最新信息</p>
+</footer>
+
+<!-- ===== FAB ===== -->
+<button class="fab" id="fabTop" title="回到顶部" aria-label="回到顶部">↑</button>
+<button class="fab fab--theme" id="fabTheme" title="切换暗色模式" aria-label="切换暗色模式">🌙</button>
+
+<!-- ===== JS ===== -->
+<script>
+(function() {
+  'use strict';
+
+  // === Toggle Card ===
+  window.toggleCard = function(header) {
+    const card = header.closest('.card');
+    card.classList.toggle('open');
+  };
+
+  // === Tab Navigation ===
+  const tabNav = document.getElementById('tabNav');
+  const tabBtns = tabNav.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('section[id]');
+
+  function setActiveTab(targetId) {
+    tabBtns.forEach(b => b.classList.remove('active'));
+    const active = tabNav.querySelector(`[data-target="${targetId}"]`);
+    if (active) active.classList.add('active');
+  }
+
+  // Click tab
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.target;
+      const target = document.getElementById(targetId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+        setActiveTab(targetId);
+      }
+    });
+  });
+
+  // Scroll spy
+  let scrollTicking = false;
+  function updateActiveTabOnScroll() {
+    let currentId = '';
+    const headerH = document.getElementById('header').offsetHeight + 20;
+    sections.forEach(section => {
+      if (section.getBoundingClientRect().top <= headerH + 50) {
+        currentId = section.id;
+      }
+    });
+    if (currentId) setActiveTab(currentId);
+    scrollTicking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!scrollTicking) {
+      requestAnimationFrame(updateActiveTabOnScroll);
+      scrollTicking = true;
+    }
+  });
+
+  // === Back to Top FAB ===
+  const fabTop = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 500) {
+      fabTop.classList.add('visible');
+    } else {
+      fabTop.classList.remove('visible');
+    }
+  });
+  fabTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // === Dark Mode ===
+  const fabTheme = document.getElementById('fabTheme');
+  const html = document.documentElement;
+
+  function setTheme(theme) {
+    html.setAttribute('data-theme', theme);
+    fabTheme.textContent = theme === 'dark' ? '☀️' : '🌙';
+    localStorage.setItem('japan-guide-theme', theme);
+  }
+
+  // Init theme
+  const savedTheme = localStorage.getItem('japan-guide-theme');
+  if (savedTheme) {
+    setTheme(savedTheme);
+  } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    setTheme('dark');
+  }
+
+  fabTheme.addEventListener('click', () => {
+    const current = html.getAttribute('data-theme');
+    setTheme(current === 'dark' ? 'light' : 'dark');
+  });
+
+  // === Checklist persistence ===
+  const checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+
+  // Load saved states
+  checkboxes.forEach(cb => {
+    const saved = localStorage.getItem('check-' + cb.dataset.check);
+    if (saved === 'true') cb.checked = true;
+  });
+
+  // Save on change
+  checkboxes.forEach(cb => {
+    cb.addEventListener('change', () => {
+      localStorage.setItem('check-' + cb.dataset.check, cb.checked);
+    });
+  });
+
+  // === Open first card of each day by default ===
+  // (Handled by adding .open class in HTML)
+
+})();
+</script>
+
+</body>
+</html>
